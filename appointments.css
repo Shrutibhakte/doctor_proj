@@ -1,0 +1,119 @@
+body{
+  font-family: Arial, sans-serif;
+  background:#f4f7fc;
+}
+
+/* CONTAINER */
+.appointments-page{
+  width:90%;
+  margin:40px auto;
+  
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 8px 18px rgba(0,0,0,0.15);
+}
+
+.appointments-page h2{
+  text-align:center;
+  color:#0d6efd;
+}
+
+/* TABLE */
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:20px;
+}
+
+th,td{
+  padding:12px;
+  text-align:center;
+}
+
+th{
+  background:#0d6efd;
+  color:white;
+}
+
+tr:nth-child(even){
+  background:#f2f2f2;
+}
+
+/* STATUS COLORS */
+.status.pending{
+  color:orange;
+  font-weight:bold;
+}
+.status.approved{
+  color:green;
+  font-weight:bold;
+}
+.status.cancelled{
+  color:red;
+  font-weight:bold;
+}
+
+/* CANCEL BUTTON */
+.cancel-btn{
+  padding:6px 12px;
+  background:red;
+  color:white;
+  text-decoration:none;
+  border-radius:5px;
+}
+.cancel-btn:hover{
+  background:darkred;
+}
+
+.navbar{
+  background:#0d6efd;
+  padding:15px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  color:rgb(76, 92, 207);
+  font-size:22px;
+  font-weight:bold;
+}
+
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+
+.nav-links a{
+  color:rgb(14, 0, 0);
+  text-decoration:none;
+  font-weight:500;
+}
+
+.nav-links a:hover{
+  text-decoration:underline;
+}
+
+
+/*.navbar{
+  background:#0d6efd;
+  color:white;
+  display:flex;
+  justify-content:space-between;
+  padding:15px 50px;
+  align-items:center;
+}
+
+.navbar ul{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+
+.navbar a{
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+}
+*/

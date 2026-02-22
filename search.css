@@ -1,0 +1,86 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+}
+
+/* HEADER */
+.header {
+  background: #1e88e5;
+  color: white;
+  padding: 20px;
+}
+
+.header h1 {
+  font-size: 28px;
+}
+
+/* BACK LINK */
+.back-link {
+  display: inline-block;
+  margin: 20px;
+  text-decoration: none;
+  color: #1e88e5;
+  font-weight: bold;
+}
+
+/* RESULTS GRID */
+.results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* DOCTOR CARD */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* CARD CONTENT */
+.card h3 {
+  color: #1e88e5;
+  margin-bottom: 8px;
+}
+
+.card p {
+  margin: 4px 0;
+  color: #555;
+}
+
+/* BOOK BUTTON */
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 14px;
+  background: #1e88e5;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.card a:hover {
+  background: #0d6efd;
+}
+
+/* NO RESULT */
+.no-result {
+  padding: 30px;
+  font-size: 18px;
+  color: red;
+  text-align: center;
+}

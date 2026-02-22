@@ -1,0 +1,109 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+.page{
+  min-height:100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url("assets/images/bg01.jpg") no-repeat center/cover;
+}
+
+/* NAVBAR */
+.navbar{
+  background:#0d6efd;
+  color:white;
+  padding:15px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:bold;
+}
+
+.nav-links a{
+  color:white;
+  margin-left:20px;
+  text-decoration:none;
+  font-weight:500;
+}
+
+.nav-links a:hover{
+  text-decoration:underline;
+}
+
+.logout{
+  color:#ffdddd;
+}
+
+/* CONTENT */
+.content{
+  text-align:center;
+  padding:60px 20px;
+  color:white;
+}
+
+.content h1{
+  margin-bottom:10px;
+}
+
+.cards{
+  margin-top:40px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+  gap:25px;
+  max-width:1000px;
+  margin-left:auto;
+  margin-right:auto;
+}
+
+/* CARDS */
+.card{
+  background:rgba(255,255,255,0.92);
+  color:#333;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.25);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.card h3{
+  color:#0d6efd;
+  margin-bottom:10px;
+}
+
+.card p{
+  font-size:14px;
+  margin-bottom:15px;
+}
+
+.card a{
+  display:inline-block;
+  padding:8px 18px;
+  background:#0d6efd;
+  color:white;
+  text-decoration:none;
+  border-radius:6px;
+}
+
+.card a:hover{
+  background:#084298;
+}
+
+.danger a{
+  background:#dc3545;
+}
+
+.danger a:hover{
+  background:#a71d2a;
+}
